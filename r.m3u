@@ -85,13 +85,13 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/WEB12_AAC.aac
 https://playerservices.streamtheworld.com/api/livestream-redirect/WEB11_AAC.aac
 #EXTINF:-1 radio="true" tvg-id="SLAM! JUIZE" tvg-name="SLAM! JUIZE" tvg-logo="https://api.mediahuisradio.nl/media/micgeukd/slam-juize_2000x2000.jpg" group-title="SLAM!",SLAM! JUIZE
 https://playerservices.streamtheworld.com/api/livestream-redirect/WEB09_AAC.aac
-#EXTINF:-1 radio="true" tvg-id="KISS" tvg-name="KISS" tvg-logo="https://cdn-profiles.tunein.com/s6004/images/logog.png" group-title="KISS Network",KISS
+#EXTINF:-1 radio="true" tvg-id="KISS" tvg-name="KISS" tvg-logo="https://media.bauerradio.com/image/upload/shows/xxtu8w52hyh6dqhzhu4t.png" group-title="KISS Network",KISS
 https://stream-kiss.hellorayo.co.uk/kissnational.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined
-#EXTINF:-1 radio="true" tvg-id="KISSTORY" tvg-name="KISSTORY" tvg-logo="https://cdn-profiles.tunein.com/s77960/images/logog.png" group-title="KISS Network",KISSTORY
+#EXTINF:-1 radio="true" tvg-id="KISSTORY" tvg-name="KISSTORY" tvg-logo="https://media.bauerradio.com/image/upload/shows/zi0lcgljxods4yr6iccm.png" group-title="KISS Network",KISSTORY
 https://stream-kiss.hellorayo.co.uk/kisstory.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined
-#EXTINF:-1 radio="true" tvg-id="KISS XTRA" tvg-name="KISS XTRA" tvg-logo="https://cdn-profiles.tunein.com/s198663/images/logog.png" group-title="KISS Network",KISS XTRA
+#EXTINF:-1 radio="true" tvg-id="KISS XTRA" tvg-name="KISS XTRA" tvg-logo="https://media.bauerradio.com/image/upload/shows/ydqtty2blcxinrwfg4gj.png" group-title="KISS Network",KISS XTRA
 https://stream-kiss.hellorayo.co.uk/kissfresh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined
-#EXTINF:-1 radio="true" tvg-id="KISS DANCE" tvg-name="KISS DANCE" tvg-logo="https://cdn-profiles.tunein.com/s321341/images/logog.png" group-title="KISS Network",KISS DANCE
+#EXTINF:-1 radio="true" tvg-id="KISS DANCE" tvg-name="KISS DANCE" tvg-logo="https://media.bauerradio.com/image/upload/shows/swpy3xindfriis2jz7da.png" group-title="KISS Network",KISS DANCE
 https://stream-kiss.hellorayo.co.uk/kissdance.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined
 #EXTINF:-1 radio="true" tvg-id="KISS BLISS" tvg-name="KISS BLISS" tvg-logo="https://media.bauerradio.com/image/upload/q_auto/v1681477215/shows/hq8hbgyrxemw6ckxzoqi.png" group-title="KISS Network",KISS BLISS
 https://stream-kiss.hellorayo.co.uk/kisstoryrb.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=520685668
